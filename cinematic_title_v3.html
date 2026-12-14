@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Cinematic Title Scene — Shot 3 (Arcane Astrolabe)</title>
+  <link rel="stylesheet" href="./src/cinematicTitleV3.css" />
+  <style>
+    html, body, #stage {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #05060a;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage"></div>
+  <script type="module">
+    import { mountCinematicTitle } from './src/cinematicTitleV3.js';
+
+    window.__cinematicTitleV3 = mountCinematicTitle(document.getElementById('stage'), {
+      assetsBaseUrl: './assets',
+      bgmUrl: './assets/audio/bgm.mp3',
+      autoplayOnFirstGesture: true,
+    });
+  </script>
+</body>
+</html>
