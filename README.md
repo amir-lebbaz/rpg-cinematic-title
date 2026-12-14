@@ -1,11 +1,19 @@
-# الموحد — Cinematic 2.5D Title Screen
+# RPG Cinematic Title Scene
 
-شاشة عنوان سينمائية تفاعلية بتقنية 2.5D، مصممة بروح الفانتازيا المظلمة.
+Interactive 2.5D dark-fantasy title backdrop featuring layered depth parallax, arcane astrolabe animations, spatialized ambient audio, and responsive desktop/mobile support.
 
-## المزايا
-- **مشاهد متعددة الطبقات:** عمق 2.5D تفاعلي مع تتبع المؤشر ومؤثرات إضاءة وضباب وجزيئات.
-- **صوتيات مدمجة:** موسيقى خلفية ومؤثرات صوتية تفاعلية عبر Web Audio API.
-- **تصميم متجاوب:** يعمل بكامل الشاشة على سطح المكتب والهاتف.
+**Created by:** Amir Lebaz (أمير لباز)
 
----
-**تطوير وتصميم:** أمير لباز (Amir Lebaz)
+## Quick Mount
+```js
+import './src/cinematicTitleV3.css';
+import { mountCinematicTitle } from './src/cinematicTitleV3.js';
+
+const scene = mountCinematicTitle(containerEl, {
+  assetsBaseUrl: './assets',
+  autoplayOnFirstGesture: true,
+});
+```
+
+## License
+© Amir Lebaz (أمير لباز). Sound effects licensed under Mixkit Sound Effects Free License.
